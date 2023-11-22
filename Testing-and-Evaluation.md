@@ -59,3 +59,14 @@ Checks if constructor creates a value returned by readNumLuggage() method is an 
 Checks that the construct creates a valid char for the canlinClass attribute
 ### testToString()
 Checks if the toString() method returns the expected output
+
+***
+
+##  App
+### shoudAnswerWithTrue()
+Checks if runClasses() method returns successful results
+
+***
+##  LuggageMangementSystem
+### testDataProcessing_Main()
+Checks if the main() method runs correctly
