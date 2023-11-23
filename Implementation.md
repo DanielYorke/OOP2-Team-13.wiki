@@ -28,3 +28,4 @@ Enter the name of the zip file to be tested.
 ![T1](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/90344dc0-cf9b-4021-bb22-9a1ad7d283e5)
 ![image](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/6b81951f-eab0-48ab-a8f3-b3766c8ad9ae)
 ![image](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/37985be3-f6df-49a0-ad6e-ebaadd248ef3)
+![image](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/6f432bcd-8899-4926-8934-03da4543a289)
