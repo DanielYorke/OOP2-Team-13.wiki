@@ -1,4 +1,4 @@
-# Welcome to the Object-Oriented Programming II Team 13 wiki!
+# Welcome to the OOP2-Team-13 wiki!
 ## Team Members
 
 | Name  | ID |
