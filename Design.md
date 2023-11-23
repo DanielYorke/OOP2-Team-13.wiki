@@ -9,3 +9,20 @@ ClassEvaluation.java as the Abstract Class and JaccardEvaluator.java as the conc
 
 ### 3. Adapter
 ProcessFiles.java adapts the files into a format that works with ClassEvaluation.java
+
+
+## Conformance to SOLID
+### Single Responsibility Principle (SRP)
+Not fully conformed, there are instances of methods and classes having more than one responsibility. Such as the ReadInZipFile class, its first method extracts and processes student submissions. But the Feedback class does conform in that all it does is provide and fetch feedback for the output
+
+### Open-Closed Principle (OCP)
+The abstract class TextSimilarityChecker is open to extension for other text similarity algorithms and it does not have any methods laying around to be edited later.
+
+### Liskov Substitution Principle (LSP)
+There are no real supertypes that can be instantiated as they are abstract. Just their concrete classes.
+
+### Interface Segregation Principle (ISP)
+Seems fully conformed in regards to the fact that while there is only one interface it does not force anything to have dead methods. An argument can be made that there should be more methods however.
+
+### Dependency Inversion Principle (DIP)
+There aren’t any situations within the code where a supertype relies on a subtype. Subtypes found rely on their abstractions.
