@@ -11,7 +11,7 @@ ClassEvaluation.java as the Abstract Class and JaccardEvaluator.java as the conc
 ProcessFiles.java adapts the files into a format that works with ClassEvaluation.java
 
 
-## Conformance to SOLID
+# Conformance to SOLID
 ### Single Responsibility Principle (SRP)
 Not fully conformed, there are instances of methods and classes having more than one responsibility. Such as the ReadInZipFile class, its first method extracts and processes student submissions. But the Feedback class does conform in that all it does is provide and fetch feedback for the output
 
@@ -26,3 +26,6 @@ Seems fully conformed in regards to the fact that while there is only one interf
 
 ### Dependency Inversion Principle (DIP)
 There aren’t any situations within the code where a supertype relies on a subtype. Subtypes found rely on their abstractions.
+
+# Class Diagram
+
