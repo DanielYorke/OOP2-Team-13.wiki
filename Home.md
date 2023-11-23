@@ -12,6 +12,8 @@
 | Faith Rose:  | 816029963  |
 | Jason Downie:  | 816004029  |
 
+***
+
 ## Project Scope and Purpose
 This project revolves around the creation of a specialized Automated Judge System designed specifically for Object-Oriented Programming 1 assignments. The system aims to accept zipped files containing one or more Java program files, verify code assessment accuracy based on the given assignment requirements and produce an in-depth PDF report containing test cases that the program successfully passed and/or failed together with feedback and scores. It will be constructed using Java following the SOLID principles, creating robust test suites and utilizing the appropriate design patterns to develop an efficient automated judging system.
 
