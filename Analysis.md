@@ -1,4 +1,10 @@
 # Major Requirements
+The major requirements of the project are:
+* a computer
+* internet connection
+* assignment rubric
+* zipped files
+* a spec to compare 
 
 ***
 
