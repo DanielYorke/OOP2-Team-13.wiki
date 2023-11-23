@@ -22,3 +22,7 @@ Enter the name of the zip file to be tested.
 ![4](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/8b3abf2a-8589-4a2e-b7a1-051f7a6683f5)
 
 ### Step 5:
+
+#API DOCUMENTATION
+
+![T1](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/90344dc0-cf9b-4021-bb22-9a1ad7d283e5)
