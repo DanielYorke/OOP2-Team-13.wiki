@@ -22,4 +22,3 @@ Our program aims to achieve the following  project goals and objectives:
 * To be packaged as a Maven Project
 * Design test suite of classes for evaluation
 * Produces an overall score of the assessment submitted
-
