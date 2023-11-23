@@ -1,4 +1,7 @@
 # Set Up Requirements
+This API requires a Java Integrated Development Environment (IDE) for proper functioning. Examples: 
+- Visual Studio Code with Java extensions installed 
+- GitHub codespaces (online VS Code with Java Extensions installed). 
 
 # How to Run
 ### Step 1:
