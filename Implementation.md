@@ -21,10 +21,10 @@ A terminal should show up with a prompt to input the name of a zip file.
 Enter the name of the zip file to be tested.
 ![4](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/8b3abf2a-8589-4a2e-b7a1-051f7a6683f5)
 
-A prompt should appear once the pdf file has been created successfully.
-![5](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/0cfff020-8d01-4a81-979f-7fd9b9663cb1)
+### Step 5:
 
-And the output folders should be with in the file.
-![6](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/abae4ac0-b3f8-43b3-8105-ac793cf3957e)
+#API DOCUMENTATION
 
-![7](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/7d15c4bf-82bc-4fdf-8fde-e9a22cdd1da7)
+![T1](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/90344dc0-cf9b-4021-bb22-9a1ad7d283e5)
+![image](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/6b81951f-eab0-48ab-a8f3-b3766c8ad9ae)
+![image](https://github.com/DanielYorke/OOP2-Team-13/assets/70714890/37985be3-f6df-49a0-ad6e-ebaadd248ef3)
