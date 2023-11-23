@@ -29,3 +29,4 @@ There aren’t any situations within the code where a supertype relies on a subt
 
 # Class Diagram
 
+![Team13-ClassDiagram](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/cf198f3c-f4f1-4ae3-a328-7a5892fcb198)
