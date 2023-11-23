@@ -21,7 +21,18 @@ A terminal should show up with a prompt to input the name of a zip file.
 Enter the name of the zip file to be tested.
 ![4](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/8b3abf2a-8589-4a2e-b7a1-051f7a6683f5)
 
+A prompt should appear once successful.
+
+![5](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/97e3c7a2-afdd-44b5-aa3f-1ad914810554)
+
 ### Step 5:
+Repeat step 4 for two more times. 
+
+The output files of all three zip file will appear with the folder.
+
+![6](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/989c1140-7d29-459e-9793-bb9fdd4462f2)
+![7](https://github.com/DanielYorke/OOP2-Team-13/assets/100068619/bbf93679-7b0c-4643-82c1-2fbbdfade3a8)
+
 
 #API DOCUMENTATION
 
